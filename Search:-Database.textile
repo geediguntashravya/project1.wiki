@@ -1,0 +1,10 @@
+The database model class Book is to used to perform the query.
+
+The attributes in the class are-
+* isbn
+* title
+* author
+* year
+
+The search must be performed in such a way that if the user selects any one of the attributes, the search bar must accept the entry of that particular only. 
+There must be error messages displayed when the user tries to search without giving any entry or performs search with attribute mismatch.
