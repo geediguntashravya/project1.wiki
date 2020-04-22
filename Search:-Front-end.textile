@@ -1,0 +1,9 @@
+*Implementation in Home page*
+
+* Adding a search button which redirects the user to search.html via route
+
+*Implementation in search page*
+
+* Creating a search bar
+* Drop down for selecting the attribute to perform the search
+* Search button/icon to perform the action
