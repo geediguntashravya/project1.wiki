@@ -1,0 +1,13 @@
+*Login route:*
+
+* The home page is called using login route
+* After clicking on search button, redirected to search.html using render_template
+
+*Search route:*
+
+When the request is 'POST'-
+* The data entered in the search bar is stored and a database query is written to retrieve the data from the table
+* When the entry and the query data match, then the result is displayed in the form of a table
+When the request is 'GET'-
+* The search page is generated
+
